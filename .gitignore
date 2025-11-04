@@ -1,0 +1,19 @@
+# dependencies
+/node_modules/
+
+# production build
+/dist/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# environment
+.env
+.env.local
+
+# VSCode settings
+.vscode/
+
+# uploads (ถ้ามี)
+uploads/
